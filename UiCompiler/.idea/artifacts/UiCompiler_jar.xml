@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="UiCompiler:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/UiCompiler_jar</output-path>
+    <root id="archive" name="UiCompiler.jar">
+      <element id="module-output" name="UiCompiler" />
+    </root>
+  </artifact>
+</component>

@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="UiCompiler">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/UiCompiler/out/artifacts/UiCompiler_jar/UiCompiler.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

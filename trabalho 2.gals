@@ -1,0 +1,72 @@
+#Options
+GenerateScanner = true
+GenerateParser = false
+Language = Java
+ScannerName = Lexico
+ScannerCaseSensitive = true
+ScannerTable = Compact
+Input = Stream
+#RegularDefinitions
+mai : [A-Z]
+min : [a-z]
+dig : [0-9]
+num : [1-9] 
+comentario_de_linha : %[ˆ\n]*
+comentario_de_bloco : \\ \*[^\\ \*]*\\ \*
+#Tokens
+id: {min} ({mai} | {min})+
+
+// simbolos especiais
+// + - * / == ~= < > = <- ( ) ; ,
+"+"
+"-"
+"*"
+"/"
+"=="
+"~="
+"<"
+">"
+"="
+"<-"
+"("
+")"
+";"
+","
+
+//  add and begin bool count
+// delete do elementOf else 
+//end false float if int list 
+// not or print read size 
+// string true until
+
+pr_add = id :"add" 
+pr_and = id : "and"
+pr_begin = id : "begin"
+pr_bool = id : "bool"
+pr_count = id : "count"
+pr_delete = id : "delete"
+pr_do = id : "do"
+pr_elementof = id : "elementof"
+pr_else = id : "else"
+pr_end = id : "end"
+pr_false = id : "false"
+pr_float = id : "float"
+pr_if = id : "if"
+pr_int = id : "int"
+pr_list = id : "list"
+pr_not = id : "not"
+pr_or = id : "or"
+pr_print = id : "print"
+pr_read = id : "read"
+pr_size = id : "size"
+pr_string = id : "string"
+pr_true = id : "true"
+pr_until = id : "until"
+
+// caracteres de formatacao
+:[\s\t\n]
+
+identificador : (({mai} {min}) | ({min}))+ (_{dig}+)?
+constante_int : 0 | {num} {dig}? {dig}? {dig}? {dig}?
+constante_float : (0 | {num} {dig}? {dig}? {dig}? {dig}?) . (0 | {dig}? {dig}? {dig}? {dig}? {num})
+constante_string : \"[ˆ\n \\ \"]*\"
